@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Transcription Job – Apply Now</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      min-height: 100vh;
+      padding: 30px 16px;
+      color: #fff;
+    }
+
+    .card {
+      max-width: 520px;
+      margin: 0 auto;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 24px;
+      padding: 36px 28px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    }
+
+    .badge {
+      display: inline-block;
+      background: linear-gradient(90deg, #f7971e, #ffd200);
+      color: #000;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 24px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .info-box {
+      background: rgba(255,255,255,0.07);
+      border-radius: 14px;
+      padding: 14px;
+      text-align: center;
+    }
+
+    .info-box .icon { font-size: 22px; margin-bottom: 4px; }
+    .info-box .label { font-size: 11px; color: rgba(255,255,255,0.5); }
+    .info-box .value { font-size: 15px; font-weight: 700; color: #ffd200; }
+
+    .requirements {
+      background: rgba(255,255,255,0.05);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 24px;
+    }
+
+    .requirements h3 {
+      font-size: 13px;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .req-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      margin-bottom: 8px;
+      color: rgba(255,255,255,0.85);
+    }
+
+    .req-item span.dot {
+      width: 6px; height: 6px;
+      background: #4ade80;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      margin: 20px 0;
+    }
+
+    .form-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .form-group { margin-bottom: 14px; }
+
+    label {
+      display: block;
+      font-size: 12px;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    input, select {
+      width: 100%;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 12px;
+      padding: 13px 16px;
+      color: #fff;
+      font-size: 14px;
+      outline: none;
+      transition: border 0.2s;
+    }
+
+    input::placeholder { color: rgba(255,255,255,0.3); }
+    input:focus, select:focus { border-color: #ffd200; }
+
+    select option { background: #302b63; color: #fff; }
+
+    .slot-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .slot-option {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255,255,255,0.06);
+      border: 1.5px solid rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 13px 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .slot-option:hover { border-color: #ffd200; background: rgba(255,210,0,0.08); }
+    .slot-option input[type="radio"] { accent-color: #ffd200; width: 16px; height: 16px; }
+
+    .slot-label { font-size: 14px; font-weight: 500; }
+    .slot-time { font-size: 12px; color: rgba(255,255,255,0.5); }
+
+    .warning {
+      background: rgba(255, 100, 100, 0.1);
+      border: 1px solid rgba(255, 100, 100, 0.3);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 12px;
+      color: rgba(255,180,180,0.9);
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 16px;
+      background: linear-gradient(90deg, #f7971e, #ffd200);
+      border: none;
+      border-radius: 14px;
+      font-size: 15px;
+      font-weight: 700;
+      color: #000;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.1s;
+    }
+
+    .submit-btn:hover { opacity: 0.9; transform: scale(0.99); }
+
+    .footer-note {
+      text-align: center;
+      font-size: 11px;
+      color: rgba(255,255,255,0.3);
+      margin-top: 16px;
+    }
+
+    .success-msg {
+      display: none;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .success-msg .icon { font-size: 50px; margin-bottom: 12px; }
+    .success-msg h2 { font-size: 20px; margin-bottom: 8px; }
+    .success-msg p { font-size: 13px; color: rgba(255,255,255,0.6); }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="badge">🎙️ Work From Home</div>
+  <h1>Bhojpuri Audio<br>Transcription Project</h1>
+  <p class="subtitle">Ghar baithe kaam karo aur kamao — apni timing ke hisaab se</p>
+
+  <div class="info-grid">
+    <div class="info-box">
+      <div class="icon">💰</div>
+      <div class="label">Per Hour Earning</div>
+      <div class="value">₹1,000</div>
+    </div>
+    <div class="info-box">
+      <div class="icon">🗓️</div>
+      <div class="label">Payment Cycle</div>
+      <div class="value">45 Days</div>
+    </div>
+    <div class="info-box">
+      <div class="icon">🏠</div>
+      <div class="label">Work Type</div>
+      <div class="value">Remote</div>
+    </div>
+    <div class="info-box">
+      <div class="icon">⏰</div>
+      <div class="label">Slots Available</div>
+      <div class="value">3 Shifts</div>
+    </div>
+  </div>
+
+  <div class="requirements">
+    <h3>Requirements</h3>
+    <div class="req-item"><span class="dot"></span> Bhojpuri acchi tarah samajh aani chahiye</div>
+    <div class="req-item"><span class="dot"></span> Hindi mein likhna aana chahiye</div>
+    <div class="req-item"><span class="dot"></span> Laptop / Computer hona chahiye</div>
+    <div class="req-item"><span class="dot"></span> Headphone hona chahiye</div>
+  </div>
+
+  <hr class="divider">
+
+  <div id="formSection">
+    <p class="form-title">🎰 Apply Karein — Time Slot Chunein</p>
+
+    <div class="form-group">
+      <label>Gmail ID</label>
+      <input type="email" id="gmail" placeholder="yourname@gmail.com" />
+    </div>
+
+    <div class="form-group">
+      <label>Phone Number</label>
+      <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" />
+    </div>
+
+    <div class="form-group">
+      <label>Apna Time Slot Chunein</label>
+      <div class="slot-grid">
+        <label class="slot-option">
+          <input type="radio" name="slot" value="12AM-8AM" />
+          <div>
+            <div class="slot-label">🌙 Night Shift</div>
+            <div class="slot-time">12:00 AM – 8:00 AM</div>
+          </div>
+        </label>
+        <label class="slot-option">
+          <input type="radio" name="slot" value="8AM-4PM" />
+          <div>
+            <div class="slot-label">☀️ Morning Shift</div>
+            <div class="slot-time">8:00 AM – 4:00 PM</div>
+          </div>
+        </label>
+        <label class="slot-option">
+          <input type="radio" name="slot" value="4PM-12AM" />
+          <div>
+            <div class="slot-label">🌆 Evening Shift</div>
+            <div class="slot-time">4:00 PM – 12:00 AM</div>
+          </div>
+        </label>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Training Time Chunein</label>
+      <div class="slot-grid">
+        <label class="slot-option">
+          <input type="radio" name="training" value="2PM-4PM" />
+          <div>
+            <div class="slot-label">📚 Training Batch 1</div>
+            <div class="slot-time">2:00 PM – 4:00 PM</div>
+          </div>
+        </label>
+        <label class="slot-option">
+          <input type="radio" name="training" value="4PM-6PM" />
+          <div>
+            <div class="slot-label">📚 Training Batch 2</div>
+            <div class="slot-time">4:00 PM – 6:00 PM</div>
+          </div>
+        </label>
+      </div>
+    </div>
+
+    <div class="warning">
+      ⚠️ <strong>Dhyan rakhein:</strong> Accuracy maintain karni hogi. Zyada galtiyan hone par payment cut hogi ya project se remove bhi ho sakta hai.
+    </div>
+
+    <button class="submit-btn" onclick="submitForm()">Submit Application ✅</button>
+    <p class="footer-note">Aapka data secure rahega. Sirf project team dekhegi.</p>
+  </div>
+
+  <div class="success-msg" id="successMsg">
+    <div class="icon">🎉</div>
+    <h2>Application Submit Ho Gayi!</h2>
+    <p>Hum aapko jald hi contact karenge.<br>Training details aapke Gmail pe aayegi.</p>
+  </div>
+</div>
+
+<script>
+  // Device fingerprint banana
+  function getDeviceId() {
+    const nav = window.navigator;
+    const screen = window.screen;
+    const fingerprint = [
+      nav.userAgent,
+      nav.language,
+      screen.colorDepth,
+      screen.width + 'x' + screen.height,
+      new Date().getTimezoneOffset(),
+      nav.hardwareConcurrency || '',
+      nav.platform || ''
+    ].join('|');
+
+    // Simple hash
+    let hash = 0;
+    for (let i = 0; i < fingerprint.length; i++) {
+      hash = ((hash << 5) - hash) + fingerprint.charCodeAt(i);
+      hash |= 0;
+    }
+    return Math.abs(hash).toString(36);
+  }
+
+  // Page load pe check karo
+  window.onload = function() {
+    const deviceId = getDeviceId();
+    const submitted = localStorage.getItem('form_submitted_' + deviceId);
+    if (submitted) {
+      document.getElementById('formSection').style.display = 'none';
+      document.getElementById('successMsg').style.display = 'block';
+      document.getElementById('successMsg').innerHTML = `
+        <div class="icon">🚫</div>
+        <h2>Already Submit Ho Chuka Hai!</h2>
+        <p>Aapne pehle hi is form ko fill kar diya hai.<br>Ek device se sirf ek baar apply kar sakte hain.</p>
+      `;
+    }
+  };
+
+  function submitForm() {
+    const deviceId = getDeviceId();
+
+    // Check: already submitted?
+    if (localStorage.getItem('form_submitted_' + deviceId)) {
+      alert("Aap pehle hi apply kar chuke hain! Ek device se sirf ek baar. 🚫");
+      return;
+    }
+
+    const gmail = document.getElementById('gmail').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const slot = document.querySelector('input[name="slot"]:checked');
+    const training = document.querySelector('input[name="training"]:checked');
+
+    if (!gmail || !phone || !slot || !training) {
+      alert("Kripya sabhi fields fill karein aur time slot chunein! ⚠️");
+      return;
+    }
+
+    if (!gmail.includes('@gmail.com')) {
+      alert("Valid Gmail ID daalen! ⚠️");
+      return;
+    }
+
+    // Google Sheets me data bhejne ke liye
+    const params = new URLSearchParams({
+      'gmail': gmail,
+      'phone': phone,
+      'slot': slot.value,
+      'training': training.value,
+      'deviceId': deviceId
+    });
+
+    fetch(`https://script.google.com/macros/s/AKfycbzdthUu_ZaXbPqx08ZMetISmy4zQD9AQ1FQ-WlvKaukz3xoIW967C1ubtWoDo_8YCRErA/exec?${params}`, {
+      method: 'GET',
+      mode: 'no-cors'
+    }).catch(() => {});
+
+    // Device ko submitted mark karo
+    localStorage.setItem('form_submitted_' + deviceId, 'true');
+
+    document.getElementById('formSection').style.display = 'none';
+    document.getElementById('successMsg').style.display = 'block';
+  }
+</script>
+
+</body>
+</html>
